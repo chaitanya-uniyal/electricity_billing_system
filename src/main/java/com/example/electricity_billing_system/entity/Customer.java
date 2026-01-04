@@ -45,4 +45,8 @@ public class Customer {
 
     @Column(nullable = false)
     private String passwordHash;
+
+    @Column(nullable = false)
+    private boolean firstLogin;
+
 }
